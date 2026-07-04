@@ -1,0 +1,41 @@
+# datasets
+dtu_input/
+dtu_dataset/
+data/
+dataset/
+datasets/
+bmvs/
+
+# outputs
+dtu_output/
+dtu_output*/
+exp_dtu/
+output/
+outputs/
+scripts/tmp/
+
+# checkpoints / meshes / logs
+**/point_cloud/
+**/train/ours_*/
+**/test/ours_*/
+*.ply
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+*.so
+
+# editor
+.vscode/
+.idea/
+
+# system
+.DS_Store
+
+# BMVS outputs
+bmvs_output/
